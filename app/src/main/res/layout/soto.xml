@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="#121212">
+
+    <TextView
+        android:layout_width="363dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="650dp"
+        android:background="#4A544A"
+        android:text="Transaksi Pembayaran "
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="20dp" />
+
+    <TextView
+        android:layout_width="363dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="357dp"
+        android:background="#202420"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="25dp" />
+
+    <TextView
+        android:layout_width="367dp"
+        android:layout_height="94dp"
+        android:layout_marginTop="600dp"
+        android:background="#202420"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="25dp" />
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:fontFamily="sans-serif-condensed"
+        android:layout_marginTop="70dp"
+        android:textSize="15dp"
+        android:text="NAMA MENU : " />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-condensed"
+        android:textColor="@color/white"
+        android:layout_marginTop="100dp"
+        android:textSize="15dp"
+        android:text="Harga : " />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:fontFamily="sans-serif-condensed"
+        android:layout_marginTop="130dp"
+        android:textSize="15dp"
+        android:text="Jumlah Pesan : " />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:fontFamily="sans-serif-condensed"
+        android:layout_marginTop="250dp"
+        android:textSize="15dp"
+        android:text="Jumlah Harga : " />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:fontFamily="sans-serif-condensed"
+        android:layout_marginTop="280dp"
+        android:textSize="15dp"
+        android:text="Diskon : " />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:fontFamily="sans-serif-condensed"
+        android:layout_marginTop="310dp"
+        android:textSize="15dp"
+        android:text="Total Dibayar : " />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:fontFamily="sans-serif-condensed"
+        android:layout_marginTop="420dp"
+        android:textSize="15dp"
+        android:text="Uang pembayaran : " />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:fontFamily="sans-serif-condensed"
+        android:layout_marginTop="450dp"
+        android:textSize="15dp"
+        android:text="Uang kembali : " />
+
+
+
+
+    <EditText
+        android:id="@+id/NamaMenu"
+        android:layout_width="132dp"
+        android:layout_height="24dp"
+        android:layout_marginLeft="110dp"
+        android:layout_marginTop="70dp"
+        android:background="@color/white"
+        android:text=""
+        android:textColor="@color/black"/>
+
+
+    <EditText
+        android:id="@+id/NamaHarga"
+        android:layout_width="132dp"
+        android:layout_height="24dp"
+        android:layout_marginLeft="110dp"
+        android:layout_marginTop="100dp"
+        android:background="@color/white"
+        android:text=""
+        android:textColor="@color/black"/>
+
+
+    <EditText
+        android:id="@+id/NamaPesan"
+        android:layout_width="132dp"
+        android:layout_height="24dp"
+        android:layout_marginLeft="110dp"
+        android:layout_marginTop="130dp"
+        android:background="@color/white"
+        android:text=""
+        android:textColor="@color/black"/>
+
+
+    <EditText
+        android:id="@+id/NamaJumlahHarga"
+        android:layout_width="132dp"
+        android:layout_height="24dp"
+        android:layout_marginLeft="110dp"
+        android:layout_marginTop="250dp"
+        android:background="@color/white"
+        android:text=""
+        android:textColor="@color/black"/>
+
+
+    <EditText
+    android:id="@+id/NamaDiskon"
+    android:layout_width="132dp"
+    android:layout_height="24dp"
+    android:layout_marginLeft="110dp"
+    android:layout_marginTop="280dp"
+        android:background="@color/white"
+    android:text=""
+    android:textColor="@color/black"/>
+
+
+    <EditText
+        android:id="@+id/NamaDibayar"
+        android:layout_width="132dp"
+        android:layout_height="24dp"
+        android:layout_marginLeft="110dp"
+        android:layout_marginTop="310dp"
+        android:background="@color/white"
+        android:text=""
+        android:textColor="@color/black"/>
+
+
+    <EditText
+        android:id="@+id/NamaPembayaran"
+        android:layout_width="132dp"
+        android:layout_height="24dp"
+        android:layout_marginLeft="115dp"
+        android:layout_marginTop="420dp"
+        android:background="@color/white"
+        android:text=""
+        android:textColor="@color/black"/>
+
+
+    <EditText
+        android:id="@+id/NamaKembali"
+        android:layout_width="132dp"
+        android:layout_height="24dp"
+        android:layout_marginLeft="115dp"
+        android:layout_marginTop="450dp"
+        android:background="@color/white"
+        android:text=""
+        android:textColor="@color/black"/>
+
+
+    <EditText
+        android:id="@+id/NamaKeterangan"
+        android:layout_width="221dp"
+        android:layout_height="71dp"
+        android:layout_marginLeft="70dp"
+        android:layout_marginTop="600dp"
+        android:text=""
+        android:textColor="@color/white"/>
+
+
+
+
+
+
+
+    <Button
+        android:id="@+id/PROSES"
+        android:layout_width="2000dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="180dp"
+        android:background="@drawable/button_square"
+        android:text="P R O S E S"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/BAYAR"
+        android:layout_width="2000dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="500dp"
+        android:background="@drawable/button_square"
+        android:text="B A Y A R"
+        android:textStyle="bold" />
+
+
+
+</RelativeLayout>

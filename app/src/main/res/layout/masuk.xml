@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="650dp"
+        android:background="#4A544A"
+        android:text="Toko Soto Pak Bass  "
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="25dp" />
+
+    <ImageView
+        android:id="@+id/Gambar"
+        android:layout_width="304dp"
+        android:layout_height="186dp"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="400dp"
+        android:foreground="?selectableItemBackground"
+        android:src="@drawable/soto" />
+
+</RelativeLayout>
